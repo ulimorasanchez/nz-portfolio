@@ -1,0 +1,35 @@
+*{box-sizing:border-box;margin:0}
+body{background:var(--page);color:var(--text);font:var(--style) var(--size)/1.55 var(--body),sans-serif;min-height:100vh}
+a{color:inherit;text-decoration:none}
+h1,h2,dt,strong,.name{font-family:var(--head),sans-serif}
+header{text-align:center;padding:3rem 1rem 2rem}
+.name{display:block;font-size:3rem;color:var(--name);line-height:1.2}
+nav{display:flex;justify-content:center;gap:clamp(3rem,18vw,15rem);margin-top:1.5rem;letter-spacing:.06em}
+nav a[aria-current],a:hover{color:var(--link)}
+p{white-space:pre-line;margin-bottom:1.2rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:4rem;max-width:68rem;margin:auto;padding:6rem 2rem;align-items:center}
+.about ul{list-style:none;padding:0;overflow-wrap:anywhere}
+.bio{text-align:var(--align)}
+.bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.grid{columns:2;column-gap:5rem;max-width:64rem;margin:auto;padding:2rem}
+.card{display:block;position:relative;break-inside:avoid;margin-bottom:5rem}
+img,video{display:block;max-width:100%}
+.card>img,.card>video,.gallery img,.gallery video{width:100%}
+.empty{aspect-ratio:4/3;background:#8883}
+.card span{position:absolute;inset:0;padding:2rem;background:#0008;color:#fff;text-align:right;opacity:0;transition:opacity .2s}
+.card strong{display:block;font-size:1.5rem;border-top:1px solid;padding-top:1rem;margin-bottom:.5rem}
+.card:hover span,.card:focus-visible span{opacity:1}
+.post{max-width:64rem;margin:auto;padding:2rem}
+.post h1{margin-bottom:2rem}
+dl{margin-bottom:3rem}dl div{margin-bottom:1rem}dt{font-weight:700}dd{white-space:pre-line}
+.gallery{columns:2;column-gap:3rem;margin-top:3rem}
+.gallery button{display:block;width:100%;padding:0;margin-bottom:3rem;break-inside:avoid}
+button{background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:3rem .5rem;background:var(--page);color:var(--text)}
+dialog[open]{display:flex;align-items:center;justify-content:center;gap:.5rem}
+dialog>button{font-size:3rem;padding:.5rem}
+dialog .close{position:absolute;top:1rem;right:1rem;font-size:1rem}
+figure{flex:1;min-width:0;text-align:center}
+figure img,figure video{margin:0 auto 1rem;max-height:65dvh}
+@media(max-width:700px){.about,.grid,.gallery{grid-template-columns:1fr;columns:1}.about{padding-top:2rem}.name{font-size:2.2rem}}
+@media(hover:none){.card span{opacity:1;top:auto;padding:1rem}}
