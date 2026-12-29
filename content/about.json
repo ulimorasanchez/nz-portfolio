@@ -1,1 +1,11 @@
-{"background":"","bio":"Write your bio here.","details":"City, year, school","links":[{"label":"email@example.com","url":"mailto:email@example.com"}]}
+{
+  "background": "/uploads/cat-cat-dance.gif",
+  "bio": "Write your bio here.",
+  "details": "City, year, school",
+  "links": [
+    {
+      "label": "email@example.com",
+      "url": "mailto:email@example.com"
+    }
+  ]
+}
