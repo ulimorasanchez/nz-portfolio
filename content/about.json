@@ -6,6 +6,10 @@
     {
       "label": "email@example.com",
       "url": "mailto:email@example.com"
+    },
+    {
+      "label": "No se si querias esto lol (ponle titulo by deleting this)",
+      "url": "https://linktr.ee/zzznat"
     }
   ]
 }
